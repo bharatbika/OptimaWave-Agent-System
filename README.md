@@ -1,4 +1,5 @@
 OptimaWave AgentAI Travel Planner
+
 Your Budget. Your Trip. Designed by AI.
 
 Introduction
@@ -9,7 +10,6 @@ Before this course, I understood LLMs but did not fully grasp agents systems tha
 Over five days, through whitepapers, codelabs, and hands on experimentation, I learned to design real agentic systems using:
 
 ADK (Agent Development Kit)
-![https___dev-to-uploads s3 amazonaws com_uploads_articles_rdpub1c1w38oxsju4s02](https://github.com/user-attachments/assets/7d8f0303-4c4b-4987-9717-04c8d27e6e5c)
 
 MLL (Machine Learning Library)
 
@@ -266,3 +266,47 @@ Day 5: How we deploy them
 OptimaWave Agent is the result of this 5 day journey a fully working structured intelligent AI travel planner.
 
 This challenge helped me grow from an intermediate ML developer to an advanced agentic system builder.
+
+
+OptimaWave AgentAI End to End Code Implementation & Output Demonstration:
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/rdpub1c1w38oxsju4s02.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/2fsswrbgwjnij6pn0bf3.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/jg7au4l5gtttm72pqzev.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/lgl610kitybf9lat3iw0.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/dxr4m7255fd4torx5bzz.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/bk46czsi31kuvd7m6grg.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/isxxgjakmmkv2km9pdtg.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/o4rhfd6vudq5uhq3yrtp.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/27gz02chohjygmd0ga4u.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/uj8r0opys67glki3vjjd.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/scgmxqt1ba54c1s7rh29.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3s5j5hxz4iob8vvqq24j.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/hyv22a41mff8cpkjw6jz.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/o6k639xup1bia6dz4ps2.png)
+
+ 
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/eog3t04gwu8e38pv2dhq.png)
+
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/r269e7vre1r4s86nk905.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/l12dg2lelpvk2y4s70mn.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q93qjt4s3sxpzliymllv.png)
+
+![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/dujfszrdfn1czb74mcd9.png)
+
